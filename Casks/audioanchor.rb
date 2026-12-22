@@ -1,6 +1,6 @@
 cask "audioanchor" do
-  version "1.1.0"
-  sha256 "fd9845e0549527f5330e518fa0ea6db06f09eb45513be163e290e41081843b19"
+  version "1.1.1"
+  sha256 "a2a80d389b557e6f30f951786346e95dab3fdece340a2ec55d5899cc25c8b8e1"
 
   url "https://github.com/wata/AudioAnchor/releases/download/#{version}/AudioAnchor-#{version}.zip"
   name "AudioAnchor"
