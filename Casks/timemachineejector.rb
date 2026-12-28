@@ -1,6 +1,6 @@
 cask "timemachineejector" do
-  version "1.1.0"
-  sha256 "2d187a502bc5e204797192d88f30214997f7c0ec16a59706170232202db9825a"
+  version "1.2.0"
+  sha256 "4af941ea34499f72ec9e7e7714a9fede86be62625aee1ca13f7dee08b11fcd01"
 
   url "https://github.com/wata/TimeMachineEjector/releases/download/#{version}/TimeMachineEjector-#{version}.zip"
   name "TimeMachineEjector"
