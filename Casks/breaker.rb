@@ -1,6 +1,6 @@
 cask "breaker" do
-  version "1.4.0"
-  sha256 "29f067e1dd6e656770c0aadeb334ffa6e3bc11d3d94e852c060343ead6112473"
+  version "1.4.1"
+  sha256 "9762231bf5f395af2921d7a3198825d75ab39297b963b468626ab533c70b848c"
 
   url "https://github.com/wata/Breaker/releases/download/#{version}/Breaker-#{version}.zip"
   name "Breaker"
